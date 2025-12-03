@@ -1,6 +1,6 @@
 # GDGC Member Profiles
 
-Full-stack application displaying GDGC Vellore Institute of Technology organizers.
+Full-stack application displaying GDGC Vellore Institute of Technology .
 
 ## Quick Start
 
