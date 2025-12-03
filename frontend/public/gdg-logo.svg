@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80">
+  <defs>
+    <style>
+      .gdg-text { fill: #5f6368; font-family: 'Google Sans', 'Product Sans', Arial, sans-serif; }
+    </style>
+  </defs>
+  <!-- Google Logo Icon -->
+  <path fill="#4285F4" d="M20,15 L25,15 L25,35 L35,35 L35,40 L20,40 Z"/>
+  <path fill="#EA4335" d="M35,15 L50,15 L50,20 L40,20 L40,25 L48,25 L48,30 L40,30 L40,35 L50,35 L50,40 L35,40 Z"/>
+  <path fill="#FBBC04" d="M20,45 L35,45 L35,50 L25,50 L25,55 L33,55 L33,60 L25,60 L25,65 L35,65 L35,70 L20,70 Z"/>
+  <path fill="#34A853" d="M35,45 L50,45 L50,70 L45,70 L45,50 L40,50 L40,70 L35,70 Z"/>
+  
+  <!-- Text: Google Developer Groups -->
+  <text class="gdg-text" x="60" y="32" font-size="18" font-weight="400">Google Developer Groups</text>
+</svg>
